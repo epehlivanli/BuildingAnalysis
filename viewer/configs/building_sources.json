@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "policy": "Stream existing native building services only; no mesh downloads/bundling. Named mesh identity and image publication rights unresolved.",
+  "items": [
+    {
+      "id": "30248a2ae6f344799f817aaf3aa59940",
+      "title": "Miami Buildings 3D - Scene Layer",
+      "provider": "Miami-Dade County GIS Technical Support Group",
+      "viewer_enabled": true,
+      "role": "primary",
+      "scene_url": "https://tiles.arcgis.com/tiles/8Pc9XBTAsYuxx9Ny/arcgis/rest/services/Miami_Buildings_3D_SLR/SceneServer/layers/0",
+      "rendering_type": "scene-layer",
+      "layer_id": 0,
+      "portal_item_id": "30248a2ae6f344799f817aaf3aa59940",
+      "license_status": "public_access_researcher_authorized_streaming_terms_not_independently_retrieved",
+      "vertical_reference_status": "model_declares_NAVD88_meters_scatterer_compatibility_unresolved",
+      "target_buildings_verified": false
+    },
+    {
+      "id": "1d1790eb8a1b48c99d2831c84126596a",
+      "title": "Buildings - Web Scene",
+      "viewer_enabled": true,
+      "role": "secondary",
+      "scene_url": "https://tiles.arcgis.com/tiles/8Pc9XBTAsYuxx9Ny/arcgis/rest/services/Buildings_Models_3D/SceneServer/layers/0",
+      "rendering_type": "scene-layer",
+      "layer_id": 0,
+      "portal_item_id": "ce420278a45a4bf4a349c37c197263b3",
+      "license_status": "researcher_authorized_streaming_terms_not_independently_retrieved",
+      "vertical_reference_status": "webscene_declares_NAVD88_meters_scatterer_compatibility_unresolved",
+      "target_buildings_verified": false
+    }
+  ],
+  "viewer_note": "Primary native I3S SceneLayer via portal item and layer 0, secondary Web Scene operational SceneLayer as fallback. Target presence and successful rendering remain to be observed. Scatterer Z is unchanged."
+}

@@ -1,0 +1,387 @@
+{
+  "dataset_id": "SunnyIsles_ASC_outputs2226",
+  "region": "Sunny Isles Beach",
+  "track": "ASC",
+  "fingerprint": "8e4ddbaf61f10c88b1ae3bbec66968db46cfdc9cffeaaac5131d79ebcaf994eb",
+  "source_fingerprints": [
+    {
+      "path": "Building_Analysis/data/real_data/Ascending/MiamiTsxSMA135/miaplpy_SunnyIslesSurfside_202209_202606/SunnyIsles/inputs/geometryRadar.h5",
+      "size": 70640584,
+      "mtime_ns": 1788366782616578102
+    },
+    {
+      "path": "Building_Analysis/data/real_data/Ascending/MiamiTsxSMA135/miaplpy_SunnyIslesSurfside_202209_202606/SunnyIsles/inputs/slcStack.h5",
+      "size": 2728136512,
+      "mtime_ns": 1788366861292607545
+    },
+    {
+      "path": "Building_Analysis/data/real_data/Ascending/MiamiTsxSMA135/miaplpy_SunnyIslesSurfside_202209_202606/SunnyIsles/outputs2226/TSX_asc_135_sarvey_20220929_20260613_N2596W08015_N2591W08015_N2591W08012_N2596W08012_exponential_thermalcorrected.csv",
+      "size": 161970851,
+      "mtime_ns": 1788366877777015209
+    },
+    {
+      "path": "Building_Analysis/data/real_data/Ascending/MiamiTsxSMA135/miaplpy_SunnyIslesSurfside_202209_202606/SunnyIsles/outputs2226/TSX_asc_135_sarvey_20220929_20260613_N2596W08015_N2591W08015_N2591W08012_N2596W08012_exponential_thermalcorrected_final_metadata.json",
+      "size": 922,
+      "mtime_ns": 1788366877927850961
+    },
+    {
+      "path": "Building_Analysis/results_joint/Estates_at_Acqualina_North/mean_timeseries_ASC.csv",
+      "size": 14369,
+      "mtime_ns": 1791916500353748321
+    },
+    {
+      "path": "Building_Analysis/results_joint/Estates_at_Acqualina_North/model_summary.json",
+      "size": 402,
+      "mtime_ns": 1791916502002434015
+    },
+    {
+      "path": "Building_Analysis/results_joint/Estates_at_Acqualina_North/point_fit_ASC.csv",
+      "size": 34553,
+      "mtime_ns": 1791916500350446701
+    },
+    {
+      "path": "Building_Analysis/results_joint/Estates_at_Acqualina_North/selected_points_ASC.csv",
+      "size": 418913,
+      "mtime_ns": 1791916500347936630
+    },
+    {
+      "path": "Building_Analysis/results_joint/Estates_at_Acqualina_North/track_summary.csv",
+      "size": 188,
+      "mtime_ns": 1791916502001886844
+    },
+    {
+      "path": "Building_Analysis/results_joint/Estates_at_Acqualina_South/mean_timeseries_ASC.csv",
+      "size": 14364,
+      "mtime_ns": 1791916503633729934
+    },
+    {
+      "path": "Building_Analysis/results_joint/Estates_at_Acqualina_South/model_summary.json",
+      "size": 402,
+      "mtime_ns": 1791916505019857883
+    },
+    {
+      "path": "Building_Analysis/results_joint/Estates_at_Acqualina_South/point_fit_ASC.csv",
+      "size": 67577,
+      "mtime_ns": 1791916503632108211
+    },
+    {
+      "path": "Building_Analysis/results_joint/Estates_at_Acqualina_South/selected_points_ASC.csv",
+      "size": 817181,
+      "mtime_ns": 1791916503627984762
+    },
+    {
+      "path": "Building_Analysis/results_joint/Estates_at_Acqualina_South/track_summary.csv",
+      "size": 186,
+      "mtime_ns": 1791916505019085884
+    },
+    {
+      "path": "Building_Analysis/results_joint/Ritz_Carlton_Residences/mean_timeseries_ASC.csv",
+      "size": 14256,
+      "mtime_ns": 1791916506628284931
+    },
+    {
+      "path": "Building_Analysis/results_joint/Ritz_Carlton_Residences/model_summary.json",
+      "size": 403,
+      "mtime_ns": 1791916508034471750
+    },
+    {
+      "path": "Building_Analysis/results_joint/Ritz_Carlton_Residences/point_fit_ASC.csv",
+      "size": 143007,
+      "mtime_ns": 1791916506626760721
+    },
+    {
+      "path": "Building_Analysis/results_joint/Ritz_Carlton_Residences/selected_points_ASC.csv",
+      "size": 1721390,
+      "mtime_ns": 1791916506618942975
+    },
+    {
+      "path": "Building_Analysis/results_joint/Ritz_Carlton_Residences/track_summary.csv",
+      "size": 189,
+      "mtime_ns": 1791916508034097909
+    },
+    {
+      "path": "Building_Analysis/results_joint/Trump_Royale/mean_timeseries_ASC.csv",
+      "size": 14195,
+      "mtime_ns": 1791916509434504508
+    },
+    {
+      "path": "Building_Analysis/results_joint/Trump_Royale/model_summary.json",
+      "size": 400,
+      "mtime_ns": 1791916510755505800
+    },
+    {
+      "path": "Building_Analysis/results_joint/Trump_Royale/point_fit_ASC.csv",
+      "size": 54239,
+      "mtime_ns": 1791916509433158159
+    },
+    {
+      "path": "Building_Analysis/results_joint/Trump_Royale/selected_points_ASC.csv",
+      "size": 652244,
+      "mtime_ns": 1791916509430103540
+    },
+    {
+      "path": "Building_Analysis/results_joint/Trump_Royale/track_summary.csv",
+      "size": 187,
+      "mtime_ns": 1791916510755227804
+    },
+    {
+      "path": "Building_Analysis/results_joint/Turnberry_Ocean_Club/mean_timeseries_ASC.csv",
+      "size": 14405,
+      "mtime_ns": 1791916512288797855
+    },
+    {
+      "path": "Building_Analysis/results_joint/Turnberry_Ocean_Club/model_summary.json",
+      "size": 402,
+      "mtime_ns": 1791916513630692481
+    },
+    {
+      "path": "Building_Analysis/results_joint/Turnberry_Ocean_Club/point_fit_ASC.csv",
+      "size": 112190,
+      "mtime_ns": 1791916512287452459
+    },
+    {
+      "path": "Building_Analysis/results_joint/Turnberry_Ocean_Club/selected_points_ASC.csv",
+      "size": 1347583,
+      "mtime_ns": 1791916512282963991
+    },
+    {
+      "path": "Building_Analysis/results_joint/Turnberry_Ocean_Club/track_summary.csv",
+      "size": 189,
+      "mtime_ns": 1791916513630433082
+    },
+    {
+      "path": "Building_Info/building_points/ASC-DESC/Estates_at_Acqualina_North.csv",
+      "size": 136758,
+      "mtime_ns": 1791834717831010818
+    },
+    {
+      "path": "Building_Info/building_points/ASC-DESC/Estates_at_Acqualina_South.csv",
+      "size": 264222,
+      "mtime_ns": 1791834960170119762
+    },
+    {
+      "path": "Building_Info/building_points/ASC-DESC/Ritz_Carlton_Residences.csv",
+      "size": 610159,
+      "mtime_ns": 1791836244096631050
+    },
+    {
+      "path": "Building_Info/building_points/ASC-DESC/Trump_Royale.csv",
+      "size": 168359,
+      "mtime_ns": 1791834495864489316
+    },
+    {
+      "path": "Building_Info/building_points/ASC-DESC/Turnberry_Ocean_Club.csv",
+      "size": 288452,
+      "mtime_ns": 1791833802491089582
+    },
+    {
+      "path": "Building_Info/building_points/buildings_manifest.csv",
+      "size": 776,
+      "mtime_ns": 1791836244103070497
+    }
+  ],
+  "count": 2079,
+  "expected_count": 2079,
+  "subset_shape": [
+    2240,
+    1310
+  ],
+  "limit": null,
+  "files": [
+    "spatial.h5",
+    "timeseries.h5",
+    "structures.h5"
+  ],
+  "geometry_status_counts": {
+    "provisional_method_a": 2079
+  },
+  "corrected": 2079,
+  "selected_unique": 2079,
+  "fit_unique": 2079,
+  "selected_excluded_unique": 0,
+  "membership_records": 2079,
+  "missing_selection_ids": [],
+  "pair_geometry_mismatches": 0,
+  "numeric_sha256": {
+    "thermal_corrected": "0f0a33ac7b7bf96c8531d06cf0ca01b28f5813ce19002545ede668bb1ac6fd49"
+  },
+  "missing_observations": {
+    "thermal_corrected": 0
+  },
+  "variants": {
+    "thermal_corrected": {
+      "dates": [
+        "20220929",
+        "20221010",
+        "20221021",
+        "20221101",
+        "20221112",
+        "20221123",
+        "20221204",
+        "20221215",
+        "20221226",
+        "20230106",
+        "20230117",
+        "20230128",
+        "20230208",
+        "20230219",
+        "20230302",
+        "20230313",
+        "20230324",
+        "20230404",
+        "20230415",
+        "20230426",
+        "20230507",
+        "20230518",
+        "20230529",
+        "20230609",
+        "20230620",
+        "20230701",
+        "20230712",
+        "20230723",
+        "20230803",
+        "20230814",
+        "20230825",
+        "20230905",
+        "20230916",
+        "20230927",
+        "20231008",
+        "20231030",
+        "20231110",
+        "20231121",
+        "20231202",
+        "20231213",
+        "20231224",
+        "20240104",
+        "20240115",
+        "20240126",
+        "20240206",
+        "20240217",
+        "20240228",
+        "20240310",
+        "20240321",
+        "20240423",
+        "20240504",
+        "20240515",
+        "20240526",
+        "20240606",
+        "20240617",
+        "20240628",
+        "20240709",
+        "20240720",
+        "20240731",
+        "20240811",
+        "20240822",
+        "20240902",
+        "20240913",
+        "20240924",
+        "20241005",
+        "20241016",
+        "20241027",
+        "20241107",
+        "20241118",
+        "20241129",
+        "20241210",
+        "20241221",
+        "20250112",
+        "20250123",
+        "20250203",
+        "20250214",
+        "20250225",
+        "20250308",
+        "20250319",
+        "20250330",
+        "20250410",
+        "20250421",
+        "20250502",
+        "20250513",
+        "20250524",
+        "20250604",
+        "20250615",
+        "20250626",
+        "20250707",
+        "20250718",
+        "20250729",
+        "20250809",
+        "20250820",
+        "20250831",
+        "20250922",
+        "20251003",
+        "20251014",
+        "20251025",
+        "20251116",
+        "20251127",
+        "20251208",
+        "20251219",
+        "20251230",
+        "20260110",
+        "20260201",
+        "20260212",
+        "20260328",
+        "20260419",
+        "20260430",
+        "20260511",
+        "20260522",
+        "20260602",
+        "20260613"
+      ],
+      "count": 2079
+    }
+  },
+  "original_available": false,
+  "source_metadata": {
+    "thermal_corrected": {
+      "PLATFORM": "Tsx",
+      "beam_mode": "SM",
+      "relative_orbit": 135,
+      "DATE": "20220929",
+      "LAT_REF1": "25.618854411982632",
+      "LAT_REF2": "25.64755073758866",
+      "LAT_REF3": "26.035610624327347",
+      "LAT_REF4": "26.064363479535317",
+      "LON_REF1": "-80.21019561695839",
+      "LON_REF2": "-80.04486652712575",
+      "LON_REF3": "-80.30059221839541",
+      "LON_REF4": "-80.13440408586425",
+      "ORBIT_DIRECTION": "ASCENDING",
+      "HEADING": "-11.600978947585258",
+      "orbit_direction": "A",
+      "unavco.relative_orbit": "135",
+      "data_type": "LOS_TIMESERIES",
+      "look_direction": "R",
+      "start_date": "20220929",
+      "end_date": "20260613",
+      "history": "2026-09-01",
+      "data_footprint": "POLYGON((-80.1181564331055 25.9145183563232,-80.1505355834961 25.9145183563232,-80.1505355834961 25.9599437713623,-80.1181564331055 25.9599437713623,-80.1181564331055 25.9145183563232))",
+      "REF_LAT": 25.942670706318477,
+      "REF_LON": -80.13270046551322
+    }
+  },
+  "coordinate_baseline_status": "native_history_unresolved",
+  "residual_status": "provisional",
+  "prior_correction_evidence": {
+    "fields": [],
+    "metadata_markers": {}
+  },
+  "method_version": "phase2b-signed-cotangent-v1",
+  "vertical_reference_status": "research_elevation_reference_unresolved",
+  "units": "Original CSV numerical units preserved; original export mm verified by Phase 2A bounded tests; Sunny Isles thermal inferred",
+  "los_sign": "physical positive direction unresolved",
+  "structural_interpretation": "Existing native model columns retained. Residual LOS is not measured differential settlement. Per-point full component time series unavailable where not archived.",
+  "source_stats_unchanged": true,
+  "elapsed_seconds": 4.597050499999998,
+  "process_peak_rss_bytes": 341590016,
+  "size_bytes": 8940769,
+  "source_prepared_store": "3D/data/processed/regional/SunnyIsles_ASC",
+  "parent_manifest_sha256": "beab01767b4c264ff7cdb25a08ede8fd60e957e3b4ffbcd3480ef90bd693fb06",
+  "example_buildings": [
+    "Ritz_Carlton_Residences",
+    "Estates_at_Acqualina_North",
+    "Estates_at_Acqualina_South",
+    "Trump_Royale",
+    "Turnberry_Ocean_Club"
+  ],
+  "subset_only": true,
+  "redistribution_status": "restricted_local_review_only",
+  "source_paths_role": "Provenance identifiers relative to the original Analysis workspace; not runtime file dependencies."
+}

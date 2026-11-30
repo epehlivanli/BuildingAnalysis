@@ -1,0 +1,20 @@
+{
+  "datasets": [
+    {
+      "dataset_id": "SunnyIsles_ASC_outputs2226",
+      "track": "ASC",
+      "subset": "SunnyIsles",
+      "region": "Sunny Isles Beach",
+      "directory": "regional/SunnyIsles_ASC",
+      "count": 2079
+    },
+    {
+      "dataset_id": "SunnyIsles_DESC_outputs2226",
+      "track": "DESC",
+      "subset": "SunnyIsles",
+      "region": "Sunny Isles Beach",
+      "directory": "regional/SunnyIsles_DESC",
+      "count": 2372
+    }
+  ]
+}

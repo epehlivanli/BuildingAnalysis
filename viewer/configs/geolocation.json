@@ -1,0 +1,20 @@
+{
+  "method_version": "phase2b-signed-cotangent-v1",
+  "default_mode": "diagnostic",
+  "incidence_bounds_deg_exclusive": [
+    0,
+    90
+  ],
+  "xy_tolerance_deg": 1e-08,
+  "dem_tolerance_m": 1e-05,
+  "angle_tolerance_deg": 1e-05,
+  "vertical_reference_status": "research_elevation_reference_unresolved",
+  "height_qc_review_above_m": 500,
+  "sensitivity_scenario": {
+    "residual_m": 100,
+    "sigma_residual_m": 5,
+    "sigma_incidence_deg": 0.5,
+    "sigma_azimuth_deg": 1
+  },
+  "research_approvals": {}
+}

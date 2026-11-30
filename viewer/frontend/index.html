@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>3D InSAR Explorer</title><link rel="stylesheet" href="https://js.arcgis.com/4.32/esri/themes/light/main.css"><link rel="stylesheet" href="/styles.css"></head>
+<body>
+<header><strong>3D InSAR Explorer</strong><span class="tag">Provisional Method A</span><span id="status" role="status">Opening local data…</span></header>
+<aside id="controls">
+<label>Analysis mode<select id="mode"><option value="regional">Regional deformation</option><option value="structural">Building structural analysis</option><option value="thermal">Thermal expansion analysis</option></select></label>
+<div id="structuralControls" hidden><label>Structural model<select id="structuralModel"></select></label><p id="structuralReference"></p><label>Deformation component · LOS mm<select id="structuralComponent"></select></label><button id="compareComponents">Compare Components · save PNG</button><small>Residual deformation; not independently measured differential settlement.</small></div><label>Region<select id="region"></select></label>
+<label>Building selection<input id="buildingSearch" placeholder="Search building names" list="buildingNames"><datalist id="buildingNames"></datalist></label>
+<button id="clearBuilding">All buildings</button>
+<fieldset><legend>Tracks</legend><label class="inline"><input type="checkbox" id="asc" checked>ASC</label><label class="inline"><input type="checkbox" id="desc" checked>DESC</label></fieldset>
+<label>Scatterers<select id="membership"><option value="all">All regional points</option><option value="selected">Manually selected</option><option value="fitted">Retained in fitting</option><option value="excluded">Selected, outside fitting</option></select></label>
+<label>Coordinates<select id="coordinates"><option value="corrected">Method A provisional X/Y</option><option value="original">Original X/Y</option></select></label>
+<label>Observation variant<select id="variant"><option value="thermal_corrected">Thermal-corrected</option><option value="original">Original</option><option value="combined">Compare both time series</option></select></label>
+<label>Color attribute<select id="attribute"><option value="velocity">Source LOS velocity</option><option value="cumulative">Cumulative LOS (last − first)</option><option value="height">Calculated elevation</option><option value="thermal">Thermal response coefficient</option><option value="coherence">Temporal coherence</option><option value="epoch">Displacement at native acquisition</option>
+<optgroup id="structuralOptions" label="Structural LOS components · fitted reference interval"><option value="struct:observed_final_mm">Total Displacement</option><option value="struct:uniform_final_mm">Uniform Settlement</option><option value="struct:height_final_mm">Height-Dependent Component</option><option value="struct:residual_final_mm">Distortion/Differential Settlement</option></optgroup></select></label>
+<div class="pair"><label>Color minimum<input type="number" id="cmin" value="-10" step="any"></label><label>Maximum<input type="number" id="cmax" value="10" step="any"></label></div>
+<label>Point size<input type="range" id="size" min="1" max="9" value="3"></label>
+<label>Point opacity<input type="range" id="opacity" min=".1" max="1" step=".05" value=".85"></label>
+<label>Regional point budget<input type="number" id="budget" min="100" max="1000" step="100" value="1000"></label>
+<label>Basemap<select id="basemap"><option value="satellite">Satellite</option><option value="gray-vector">Light gray</option><option value="none">No external basemap</option></select></label>
+<label>Building source<select id="buildingSource"><option value="auto">Primary scene, secondary fallback</option></select></label>
+<label class="inline"><input type="checkbox" id="buildings" checked disabled>Buildings <small id="buildingStatus">unavailable</small></label>
+<label>Building opacity<input type="range" id="buildingOpacity" min="0" max="1" step=".05" value=".5" disabled></label>
+<button id="reset">Reset camera</button> <button id="saveSnapshot">Save mode snapshot</button>
+<details><summary>Exact point lookup (including unsampled)</summary><label>Dataset<select id="exactDataset"></select></label><label>Point ID<input id="exactPoint" inputmode="numeric"></label><button id="exactSearch">Inspect point</button></details>
+<details><summary>Scientific status</summary><div id="limitations"></div><p>Height = dem_error − dem. Elevations retain the native research reference. Visual alignment is not certification.</p></details>
+</aside>
+<main>
+<section id="mapPanel"><div id="arcgisMap"></div><canvas id="fallbackMap" tabindex="0" aria-label="Interactive georeferenced 3D scatterer map. Drag to rotate and tilt. Scroll to zoom. Click a point to inspect."></canvas>
+<div id="timeControls"><label>Native acquisition<select id="acquisition"></select></label><div class="timelineRow"><input type="range" id="timeline" min="0" max="0" value="0"><button id="play">Play</button></div><small id="temporalNote">Native calendars only · XYZ fixed</small></div>
+<details id="analysisPanel"><summary>Building analysis · complete population</summary><p id="analysisStatus">Choose an existing building.</p><label>Analysis population (independent of map)<select id="analysisMembership"><option value="all">All selected points</option><option value="fitted">Retained in fitting</option><option value="excluded">Selected, excluded from fitting</option></select></label><div id="analysisCounts"></div><div id="componentStatistics"></div><details><summary>Archived model parameters and fit quality</summary><div id="analysisParameters"></div></details><label>Height comparison component<select id="analysisComponent"><option value="cumulative">Stored last − first LOS</option></select></label><div id="analysisMean" class="scienceChart"></div><div id="analysisHeight" class="scienceChart"></div><div id="analysisDistribution" class="scienceChart"></div><div id="analysisTemperature" class="scienceChart" hidden></div><p id="analysisLimitations" class="warning"></p><details><summary>Native calendars, archive parameters, fit quality and provenance</summary><pre id="analysisProvenance"></pre></details></details>
+<div id="mapNote">Local 3D view · Drag to rotate/tilt · Scroll to zoom · Click a point</div>
+<div id="legend" aria-label="Map color scale"><div id="legendUnit">LOS mm/yr</div><div class="legendScale"><div class="ramp"></div><div class="legendEnds"><span id="legendMax">10</span><span id="legendMin">−10</span></div></div><small>Gray: unavailable</small></div>
+<div id="counts"></div></section>
+<section id="lower"><div id="pointInfo"><h2>Point inspection</h2><p>Click a scatterer in the map.</p></div><div id="chartPanel"><div id="chartTitle">Native acquisition time series</div><div id="chart"></div><div id="chartNote">Select a point to load its observations.</div></div></section>
+</main>
+<script type="module" src="/app.js"></script>
+</body></html>

@@ -1,0 +1,6 @@
+building,selection_file,has_ASC,has_DESC,n_ASC,n_DESC
+Estates at Acqualina North,Estates_at_Acqualina_North.csv,True,True,174,227
+Estates at Acqualina South,Estates_at_Acqualina_South.csv,True,True,340,444
+Ritz Carlton Residences,Ritz_Carlton_Residences.csv,True,True,725,1152
+Trump Royale,Trump_Royale.csv,True,True,277,238
+Turnberry Ocean Club,Turnberry_Ocean_Club.csv,True,True,563,311

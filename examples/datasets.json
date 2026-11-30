@@ -1,0 +1,234 @@
+{
+  "datasets": [
+    {
+      "dataset_id": "SunnyIsles_ASC_outputs2226",
+      "region": "Sunny Isles Beach",
+      "subset": "SunnyIsles",
+      "track": "ASC",
+      "relative_orbit": 135,
+      "active": true,
+      "output_dir": "data/sunny_isles/ascending",
+      "geometry": "data/native/ascending/inputs/geometryRadar.h5",
+      "stack": "data/native/ascending/inputs/slcStack.h5",
+      "sarvey_ts": null,
+      "active_csv_pair": {
+        "original": null,
+        "thermal_corrected": "data/sunny_isles/ascending/TSX_ASC.csv",
+        "final_metadata": {
+          "original": null,
+          "thermal_corrected": "data/sunny_isles/ascending/TSX_ASC_final_metadata.json"
+        }
+      },
+      "building_selections": [
+        {
+          "selection": "data/sunny_isles/building_points/Estates_at_Acqualina_North.csv"
+        },
+        {
+          "selection": "data/sunny_isles/building_points/Estates_at_Acqualina_South.csv"
+        },
+        {
+          "selection": "data/sunny_isles/building_points/Ritz_Carlton_Residences.csv"
+        },
+        {
+          "selection": "data/sunny_isles/building_points/Trump_Royale.csv"
+        },
+        {
+          "selection": "data/sunny_isles/building_points/Turnberry_Ocean_Club.csv"
+        }
+      ],
+      "selection_source_filename": "TSX_asc_135_sarvey_20220929_20260613_N2596W08015_N2591W08015_N2591W08012_N2596W08012_exponential_thermalcorrected.csv",
+      "selection_manifests": [
+        "data/sunny_isles/building_points/buildings_manifest.csv"
+      ],
+      "structural_results": [
+        {
+          "building": "Estates_at_Acqualina_North",
+          "path": "data/sunny_isles/results_joint/Estates_at_Acqualina_North",
+          "files": [
+            "mean_timeseries_ASC.csv",
+            "mean_timeseries_DESC.csv",
+            "model_summary.json",
+            "point_fit_ASC.csv",
+            "point_fit_DESC.csv",
+            "selected_points_ASC.csv",
+            "selected_points_DESC.csv",
+            "track_summary.csv"
+          ]
+        },
+        {
+          "building": "Estates_at_Acqualina_South",
+          "path": "data/sunny_isles/results_joint/Estates_at_Acqualina_South",
+          "files": [
+            "mean_timeseries_ASC.csv",
+            "mean_timeseries_DESC.csv",
+            "model_summary.json",
+            "point_fit_ASC.csv",
+            "point_fit_DESC.csv",
+            "selected_points_ASC.csv",
+            "selected_points_DESC.csv",
+            "track_summary.csv"
+          ]
+        },
+        {
+          "building": "Ritz_Carlton_Residences",
+          "path": "data/sunny_isles/results_joint/Ritz_Carlton_Residences",
+          "files": [
+            "mean_timeseries_ASC.csv",
+            "mean_timeseries_DESC.csv",
+            "model_summary.json",
+            "point_fit_ASC.csv",
+            "point_fit_DESC.csv",
+            "selected_points_ASC.csv",
+            "selected_points_DESC.csv",
+            "track_summary.csv"
+          ]
+        },
+        {
+          "building": "Trump_Royale",
+          "path": "data/sunny_isles/results_joint/Trump_Royale",
+          "files": [
+            "mean_timeseries_ASC.csv",
+            "mean_timeseries_DESC.csv",
+            "model_summary.json",
+            "point_fit_ASC.csv",
+            "point_fit_DESC.csv",
+            "selected_points_ASC.csv",
+            "selected_points_DESC.csv",
+            "track_summary.csv"
+          ]
+        },
+        {
+          "building": "Turnberry_Ocean_Club",
+          "path": "data/sunny_isles/results_joint/Turnberry_Ocean_Club",
+          "files": [
+            "mean_timeseries_ASC.csv",
+            "mean_timeseries_DESC.csv",
+            "model_summary.json",
+            "point_fit_ASC.csv",
+            "point_fit_DESC.csv",
+            "selected_points_ASC.csv",
+            "selected_points_DESC.csv",
+            "track_summary.csv"
+          ]
+        }
+      ],
+      "method_a_approval": "Replace with your dataset-specific reviewed provisional Method A adoption reference",
+      "units": "LOS mm; source velocity mm/year"
+    },
+    {
+      "dataset_id": "SunnyIsles_DESC_outputs2226",
+      "region": "Sunny Isles Beach",
+      "subset": "SunnyIsles",
+      "track": "DESC",
+      "relative_orbit": 36,
+      "active": true,
+      "output_dir": "data/sunny_isles/descending",
+      "geometry": "data/native/descending/inputs/geometryRadar.h5",
+      "stack": "data/native/descending/inputs/slcStack.h5",
+      "sarvey_ts": null,
+      "active_csv_pair": {
+        "original": null,
+        "thermal_corrected": "data/sunny_isles/descending/TSX_DESC.csv",
+        "final_metadata": {
+          "original": null,
+          "thermal_corrected": "data/sunny_isles/descending/TSX_DESC_final_metadata.json"
+        }
+      },
+      "building_selections": [
+        {
+          "selection": "data/sunny_isles/building_points/Estates_at_Acqualina_North.csv"
+        },
+        {
+          "selection": "data/sunny_isles/building_points/Estates_at_Acqualina_South.csv"
+        },
+        {
+          "selection": "data/sunny_isles/building_points/Ritz_Carlton_Residences.csv"
+        },
+        {
+          "selection": "data/sunny_isles/building_points/Trump_Royale.csv"
+        },
+        {
+          "selection": "data/sunny_isles/building_points/Turnberry_Ocean_Club.csv"
+        }
+      ],
+      "selection_source_filename": "TSX_desc_036_sarvey_20220901_20260527_N2596W08013_N2592W08013_N2592W08012_N2596W08012_exponential_thermalcorrected.csv",
+      "selection_manifests": [
+        "data/sunny_isles/building_points/buildings_manifest.csv"
+      ],
+      "structural_results": [
+        {
+          "building": "Estates_at_Acqualina_North",
+          "path": "data/sunny_isles/results_joint/Estates_at_Acqualina_North",
+          "files": [
+            "mean_timeseries_ASC.csv",
+            "mean_timeseries_DESC.csv",
+            "model_summary.json",
+            "point_fit_ASC.csv",
+            "point_fit_DESC.csv",
+            "selected_points_ASC.csv",
+            "selected_points_DESC.csv",
+            "track_summary.csv"
+          ]
+        },
+        {
+          "building": "Estates_at_Acqualina_South",
+          "path": "data/sunny_isles/results_joint/Estates_at_Acqualina_South",
+          "files": [
+            "mean_timeseries_ASC.csv",
+            "mean_timeseries_DESC.csv",
+            "model_summary.json",
+            "point_fit_ASC.csv",
+            "point_fit_DESC.csv",
+            "selected_points_ASC.csv",
+            "selected_points_DESC.csv",
+            "track_summary.csv"
+          ]
+        },
+        {
+          "building": "Ritz_Carlton_Residences",
+          "path": "data/sunny_isles/results_joint/Ritz_Carlton_Residences",
+          "files": [
+            "mean_timeseries_ASC.csv",
+            "mean_timeseries_DESC.csv",
+            "model_summary.json",
+            "point_fit_ASC.csv",
+            "point_fit_DESC.csv",
+            "selected_points_ASC.csv",
+            "selected_points_DESC.csv",
+            "track_summary.csv"
+          ]
+        },
+        {
+          "building": "Trump_Royale",
+          "path": "data/sunny_isles/results_joint/Trump_Royale",
+          "files": [
+            "mean_timeseries_ASC.csv",
+            "mean_timeseries_DESC.csv",
+            "model_summary.json",
+            "point_fit_ASC.csv",
+            "point_fit_DESC.csv",
+            "selected_points_ASC.csv",
+            "selected_points_DESC.csv",
+            "track_summary.csv"
+          ]
+        },
+        {
+          "building": "Turnberry_Ocean_Club",
+          "path": "data/sunny_isles/results_joint/Turnberry_Ocean_Club",
+          "files": [
+            "mean_timeseries_ASC.csv",
+            "mean_timeseries_DESC.csv",
+            "model_summary.json",
+            "point_fit_ASC.csv",
+            "point_fit_DESC.csv",
+            "selected_points_ASC.csv",
+            "selected_points_DESC.csv",
+            "track_summary.csv"
+          ]
+        }
+      ],
+      "method_a_approval": "Replace with your dataset-specific reviewed provisional Method A adoption reference",
+      "units": "LOS mm; source velocity mm/year"
+    }
+  ]
+}

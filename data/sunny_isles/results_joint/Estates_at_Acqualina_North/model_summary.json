@@ -1,0 +1,14 @@
+{
+  "model": "linear",
+  "joint": true,
+  "parameters": {
+    "vU": -10.481575507084319,
+    "gU": -0.02137789308004313,
+    "thetaE": 22.10415915266286
+  },
+  "success": true,
+  "message": "`xtol` termination condition is satisfied.",
+  "rmse_mm": 4.700731465345807,
+  "height_mode_warning": "Height proxy is not independently validated as physical structural height",
+  "single_track_warning": null
+}

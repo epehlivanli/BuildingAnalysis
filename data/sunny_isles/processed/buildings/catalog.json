@@ -1,0 +1,102 @@
+{
+  "Ritz_Carlton_Residences": [
+    {
+      "dataset_id": "SunnyIsles_ASC_outputs2226",
+      "track": "ASC",
+      "selection_source": "../building_points/Ritz_Carlton_Residences.csv",
+      "spatial_membership": "regional/SunnyIsles_ASC/spatial.h5:memberships",
+      "structural_file": "regional/SunnyIsles_ASC/structures.h5",
+      "test_duplicate": false,
+      "selection_source_provenance": "Building_Info/building_points/ASC-DESC/Ritz_Carlton_Residences.csv"
+    },
+    {
+      "dataset_id": "SunnyIsles_DESC_outputs2226",
+      "track": "DESC",
+      "selection_source": "../building_points/Ritz_Carlton_Residences.csv",
+      "spatial_membership": "regional/SunnyIsles_DESC/spatial.h5:memberships",
+      "structural_file": "regional/SunnyIsles_DESC/structures.h5",
+      "test_duplicate": false,
+      "selection_source_provenance": "Building_Info/building_points/ASC-DESC/Ritz_Carlton_Residences.csv"
+    }
+  ],
+  "Estates_at_Acqualina_North": [
+    {
+      "dataset_id": "SunnyIsles_ASC_outputs2226",
+      "track": "ASC",
+      "selection_source": "../building_points/Estates_at_Acqualina_North.csv",
+      "spatial_membership": "regional/SunnyIsles_ASC/spatial.h5:memberships",
+      "structural_file": "regional/SunnyIsles_ASC/structures.h5",
+      "test_duplicate": false,
+      "selection_source_provenance": "Building_Info/building_points/ASC-DESC/Estates_at_Acqualina_North.csv"
+    },
+    {
+      "dataset_id": "SunnyIsles_DESC_outputs2226",
+      "track": "DESC",
+      "selection_source": "../building_points/Estates_at_Acqualina_North.csv",
+      "spatial_membership": "regional/SunnyIsles_DESC/spatial.h5:memberships",
+      "structural_file": "regional/SunnyIsles_DESC/structures.h5",
+      "test_duplicate": false,
+      "selection_source_provenance": "Building_Info/building_points/ASC-DESC/Estates_at_Acqualina_North.csv"
+    }
+  ],
+  "Estates_at_Acqualina_South": [
+    {
+      "dataset_id": "SunnyIsles_ASC_outputs2226",
+      "track": "ASC",
+      "selection_source": "../building_points/Estates_at_Acqualina_South.csv",
+      "spatial_membership": "regional/SunnyIsles_ASC/spatial.h5:memberships",
+      "structural_file": "regional/SunnyIsles_ASC/structures.h5",
+      "test_duplicate": false,
+      "selection_source_provenance": "Building_Info/building_points/ASC-DESC/Estates_at_Acqualina_South.csv"
+    },
+    {
+      "dataset_id": "SunnyIsles_DESC_outputs2226",
+      "track": "DESC",
+      "selection_source": "../building_points/Estates_at_Acqualina_South.csv",
+      "spatial_membership": "regional/SunnyIsles_DESC/spatial.h5:memberships",
+      "structural_file": "regional/SunnyIsles_DESC/structures.h5",
+      "test_duplicate": false,
+      "selection_source_provenance": "Building_Info/building_points/ASC-DESC/Estates_at_Acqualina_South.csv"
+    }
+  ],
+  "Trump_Royale": [
+    {
+      "dataset_id": "SunnyIsles_ASC_outputs2226",
+      "track": "ASC",
+      "selection_source": "../building_points/Trump_Royale.csv",
+      "spatial_membership": "regional/SunnyIsles_ASC/spatial.h5:memberships",
+      "structural_file": "regional/SunnyIsles_ASC/structures.h5",
+      "test_duplicate": false,
+      "selection_source_provenance": "Building_Info/building_points/ASC-DESC/Trump_Royale.csv"
+    },
+    {
+      "dataset_id": "SunnyIsles_DESC_outputs2226",
+      "track": "DESC",
+      "selection_source": "../building_points/Trump_Royale.csv",
+      "spatial_membership": "regional/SunnyIsles_DESC/spatial.h5:memberships",
+      "structural_file": "regional/SunnyIsles_DESC/structures.h5",
+      "test_duplicate": false,
+      "selection_source_provenance": "Building_Info/building_points/ASC-DESC/Trump_Royale.csv"
+    }
+  ],
+  "Turnberry_Ocean_Club": [
+    {
+      "dataset_id": "SunnyIsles_ASC_outputs2226",
+      "track": "ASC",
+      "selection_source": "../building_points/Turnberry_Ocean_Club.csv",
+      "spatial_membership": "regional/SunnyIsles_ASC/spatial.h5:memberships",
+      "structural_file": "regional/SunnyIsles_ASC/structures.h5",
+      "test_duplicate": false,
+      "selection_source_provenance": "Building_Info/building_points/ASC-DESC/Turnberry_Ocean_Club.csv"
+    },
+    {
+      "dataset_id": "SunnyIsles_DESC_outputs2226",
+      "track": "DESC",
+      "selection_source": "../building_points/Turnberry_Ocean_Club.csv",
+      "spatial_membership": "regional/SunnyIsles_DESC/spatial.h5:memberships",
+      "structural_file": "regional/SunnyIsles_DESC/structures.h5",
+      "test_duplicate": false,
+      "selection_source_provenance": "Building_Info/building_points/ASC-DESC/Turnberry_Ocean_Club.csv"
+    }
+  ]
+}

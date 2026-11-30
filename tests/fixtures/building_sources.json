@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "30248a2ae6f344799f817aaf3aa59940",
+      "viewer_enabled": true,
+      "rendering_type": "scene-layer",
+      "scene_url": "https://tiles.arcgis.com/tiles/8Pc9XBTAsYuxx9Ny/arcgis/rest/services/Miami_Buildings_3D_SLR/SceneServer/layers/0",
+      "layer_id": 0,
+      "portal_item_id": "30248a2ae6f344799f817aaf3aa59940",
+      "title": "Miami Buildings 3D - Scene Layer",
+      "role": "primary"
+    },
+    {
+      "id": "1d1790eb8a1b48c99d2831c84126596a",
+      "viewer_enabled": true,
+      "rendering_type": "scene-layer",
+      "scene_url": "https://tiles.arcgis.com/tiles/8Pc9XBTAsYuxx9Ny/arcgis/rest/services/Buildings_Models_3D/SceneServer/layers/0",
+      "layer_id": 0,
+      "portal_item_id": "ce420278a45a4bf4a349c37c197263b3",
+      "title": "Buildings - Web Scene",
+      "role": "secondary"
+    }
+  ]
+}

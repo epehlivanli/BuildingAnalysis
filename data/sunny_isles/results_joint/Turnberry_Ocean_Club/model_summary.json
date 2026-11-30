@@ -1,0 +1,14 @@
+{
+  "model": "linear",
+  "joint": true,
+  "parameters": {
+    "vU": -7.401593676409926,
+    "gU": -0.032712057209631704,
+    "thetaE": 25.20561308956817
+  },
+  "success": true,
+  "message": "`ftol` termination condition is satisfied.",
+  "rmse_mm": 5.165494928464706,
+  "height_mode_warning": "Height proxy is not independently validated as physical structural height",
+  "single_track_warning": null
+}

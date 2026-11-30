@@ -1,0 +1,39 @@
+{
+  "host": "127.0.0.1",
+  "port": 8765,
+  "arcgis_version": "4.32",
+  "plotly_version": "2.35.2",
+  "default_region": "Sunny Isles Beach",
+  "point_limit_per_dataset": 1000,
+  "max_point_limit": 1000,
+  "regions": {
+    "Sunny Isles Beach": {
+      "subsets": [
+        "SunnyIsles"
+      ],
+      "bbox": [
+        -80.128,
+        25.919,
+        -80.116,
+        25.951
+      ]
+    }
+  },
+  "scientific_limitations": [
+    "Method A coordinates are provisional; physical residual reference unresolved.",
+    "Upstream coordinate history is incomplete; absolute positioning lacks independent validation.",
+    "Physical LOS sign is unresolved. Displacement is LOS, not vertical.",
+    "Scatterer and building vertical datum compatibility is unresolved.",
+    "Building services declare NAVD88 meter elevations; compatibility with scatterer research Z remains unresolved.",
+    "Named-building mesh identities remain unverified.",
+    "Archived structural coverage is incomplete; per-point model component time series and additional tilt components are unavailable unless archived.",
+    "Sunny Isles original observations and thermal support tables are unavailable; not reconstructed."
+  ],
+  "regional_point_budget": 1000,
+  "building_point_budget": 1000,
+  "max_rendering_budget": 1000,
+  "display_sampling": "spatial-height-strata-v1",
+  "playback_interval_ms": 1200,
+  "playback_overload_ms": 1800,
+  "analysis_population_policy": "complete selected/fitted/excluded membership; independent of map sample"
+}
